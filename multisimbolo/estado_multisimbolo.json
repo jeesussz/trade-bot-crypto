@@ -1,0 +1,26 @@
+{
+  "ts": "2026-05-10 20:27:56",
+  "posiciones": 3,
+  "ops_hoy": 0,
+  "perdidas_hoy_usd": 0.0,
+  "en_pausa": false,
+  "simbolos_activos": [
+    "BTC/USDC",
+    "ETH/USDC",
+    "BNB/USDC"
+  ],
+  "detalles": {
+    "BTC/USDC": {
+      "precio_entrada": 81322.24,
+      "pnl_pct": 100.04
+    },
+    "ETH/USDC": {
+      "precio_entrada": 2361.12,
+      "pnl_pct": 100.03
+    },
+    "BNB/USDC": {
+      "precio_entrada": 659.67,
+      "pnl_pct": 100.29
+    }
+  }
+}
